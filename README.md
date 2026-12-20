@@ -1,5 +1,7 @@
 # crypto-pulse-mcp
 
+[![markankamaransheogarat-sys/crypto-pulse-mcp MCP server](https://glama.ai/mcp/servers/markankamaransheogarat-sys/crypto-pulse-mcp/badges/score.svg)](https://glama.ai/mcp/servers/markankamaransheogarat-sys/crypto-pulse-mcp)
+
 Read-only crypto market data for AI assistants, over the [Model Context Protocol](https://modelcontextprotocol.io).
 Ask Claude (or any MCP client) about prices, funding, open interest, DeFi TVL and stablecoin flows and get
 structured answers from public APIs. **No API keys. No trading. No account access.**
